@@ -1,0 +1,7 @@
+id = "blueprint-studio-theme"
+name = "Blueprint Studio"
+version = "0.1.0"
+schema_version = 1
+authors = ["Jayesh Mate <Jayesh23mate@gmail.com>"]
+description = "Dark and light themes with deep blue title and status bars, warm neutral surfaces and clear syntax colors."
+repository = "https://github.com/justtJayesh/blueprint-studio-theme"
